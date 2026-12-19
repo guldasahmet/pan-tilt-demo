@@ -1,21 +1,21 @@
-# Termal kamera • Pan-tilt masaüstü demosu
+# Thermal camera • Pan-tilt bench demonstration
 
-Termal kamera ve iki eksenli kamera platformuyla yaptığım entegrasyon çalışmasında, hareketli bir sıcak nesneyi ve kamera görüntüsünü aynı kayıtta göstermek istedim. Deneyde sıcak bir bardak kullandım.
+A two-axis camera platform and its live thermal feed appear in the same recording as a warm cup moves across the scene.
 
-![Döner kamera platformu, bilgisayardaki termal görüntü ve bardak](docs/assets/second.jpg)
+![Camera platform on the left, thermal display in the center and warm cup on the right](docs/assets/second.jpg)
 
-*İlk konum · Solda kamera düzeneği, ortada canlı görüntü, sağda sıcak bardak.*
+*First position. The laptop displays the thermal camera feed.*
 
-![Aynı düzeneğin farklı bardak konumunda görünümü](docs/assets/bench.jpg)
+![Bench setup with the cup in a second position](docs/assets/bench.jpg)
 
-*İkinci konum · Aynı demo kaydından yaklaşık on saniye sonraki kare.*
+*Second position, approximately ten seconds later.*
 
-## Demo kapsamı
+## Scope
 
-Görüntüler termal kameranın ve fiziksel düzeneğin birlikte çalıştığı laboratuvar ortamını gösteriyor. Bu kayıttan konum hatası, gecikme veya saha performansı için sayısal bir sonuç çıkarmıyorum.
+These frames document a laboratory integration test. The recording provides no quantitative estimate of positioning error, latency or field performance.
 
-[Raspberry Pi üzerindeki çift kameralı prototip](https://github.com/guldasahmet/drone-bird-control-ui/tree/feature/dual-camera-ui) farklı bir çalışma. Buradaki platformun kaynak kodunu o depo içermiyor.
+The [dual-camera Raspberry Pi prototype](https://github.com/guldasahmet/drone-bird-control-ui-demo) is a separate project with different hardware.
 
 ---
 
-[Ahmet Güldaş](https://github.com/guldasahmet) · Spikedge staj çalışması, 2026. Bu depo yalnızca sonuçları ve demo görüntülerini içerir. Kaynak kod ve iç mimari paylaşılmamaktadır.
+[Ahmet Güldaş](https://github.com/guldasahmet) · Spikedge internship, 2026. This case study includes demonstration images and observations. The source code and internal design remain private.
